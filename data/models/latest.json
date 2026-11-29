@@ -201,6 +201,41 @@
     "aliases": []
   },
   {
+    "id": "alibaba/qwen2.5-72b-instruct",
+    "slug": "qwen2.5-72b-instruct",
+    "lab": "alibaba",
+    "name": "Qwen2.5 72B Instruct",
+    "family": "qwen",
+    "releaseDate": "2024-09-19",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": true,
+    "price": {
+      "input": 0.36,
+      "output": 0.4
+    },
+    "blended": 0.37,
+    "priceSource": "deepinfra",
+    "context": 32768,
+    "maxOutput": 8192,
+    "modalitiesIn": [
+      "text"
+    ],
+    "capabilities": {
+      "reasoning": false,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "deepinfra",
+        "input": 0.36,
+        "output": 0.4
+      }
+    ],
+    "aliases": []
+  },
+  {
     "id": "alibaba/qwen2.5-coder-32b-instruct",
     "slug": "qwen2.5-coder-32b-instruct",
     "lab": "alibaba",
@@ -231,6 +266,41 @@
         "provider": "cloudflare-workers-ai",
         "input": 0.66,
         "output": 1
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "alibaba/qwen3-14b",
+    "slug": "qwen3-14b",
+    "lab": "alibaba",
+    "name": "Qwen3 14B",
+    "family": "qwen",
+    "releaseDate": "2025-04-28",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": true,
+    "price": {
+      "input": 0.12,
+      "output": 0.24
+    },
+    "blended": 0.15,
+    "priceSource": "deepinfra",
+    "context": 40960,
+    "maxOutput": 32768,
+    "modalitiesIn": [
+      "text"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "deepinfra",
+        "input": 0.12,
+        "output": 0.24
       }
     ],
     "aliases": []
