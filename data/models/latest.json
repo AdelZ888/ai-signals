@@ -6464,6 +6464,11 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 2.1,
+        "output": 10.5
+      },
+      {
         "provider": "deepinfra",
         "input": 2.85,
         "output": 14.25
@@ -6480,11 +6485,6 @@
       },
       {
         "provider": "baseten",
-        "input": 3,
-        "output": 15
-      },
-      {
-        "provider": "fireworks-ai",
         "input": 3,
         "output": 15
       },
@@ -9299,12 +9299,12 @@
         "output": 0.25
       },
       {
-        "provider": "deepinfra",
-        "input": 0.09,
-        "output": 0.3
+        "provider": "baseten",
+        "input": 0.15,
+        "output": 0.5
       },
       {
-        "provider": "baseten",
+        "provider": "deepinfra",
         "input": 0.15,
         "output": 0.5
       },
@@ -9363,6 +9363,51 @@
       "structuredOutput": true
     },
     "hosts": [],
+    "aliases": []
+  },
+  {
+    "id": "zhipuai/glm-5.4",
+    "slug": "glm-5.4",
+    "lab": "zhipuai",
+    "name": "GLM-5.4",
+    "family": "glm",
+    "releaseDate": "2026-11-23",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 1.4,
+      "output": 4.4,
+      "cacheRead": 0.26,
+      "cacheWrite": 0
+    },
+    "blended": 2.15,
+    "priceSource": "zai",
+    "context": 1000000,
+    "maxOutput": 131072,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "baseten",
+        "input": 1.4,
+        "output": 4.4
+      },
+      {
+        "provider": "nebius",
+        "input": 1.4,
+        "output": 4.4
+      }
+    ],
     "aliases": []
   },
   {
