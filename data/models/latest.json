@@ -7,7 +7,7 @@
     "family": "qwen-flash",
     "releaseDate": "2025-07-28",
     "knowledgeCutoff": "2024-04",
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 0.05,
@@ -75,7 +75,7 @@
     "family": "qwen-max",
     "releaseDate": "2024-04-03",
     "knowledgeCutoff": "2024-04",
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 1.6,
@@ -198,7 +198,7 @@
     "family": "qwen-plus",
     "releaseDate": "2024-01-25",
     "knowledgeCutoff": "2024-04",
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 0.4,
@@ -663,7 +663,7 @@
     "family": "qwen-coder-flash",
     "releaseDate": "2025-07-28",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 0.3,
@@ -899,7 +899,7 @@
     "family": "qwen-vl-plus",
     "releaseDate": "2025-09-23",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 0.2,
@@ -950,7 +950,7 @@
     "family": "qwen",
     "releaseDate": "2026-02-23",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": true,
     "price": {
       "input": 0.4,
@@ -987,7 +987,7 @@
     "family": "qwen",
     "releaseDate": "2026-02-23",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": true,
     "price": {
       "input": 0.3,
@@ -1029,7 +1029,7 @@
     "family": "qwen",
     "releaseDate": "2026-02-23",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": true,
     "price": {
       "input": 0.25,
@@ -1160,7 +1160,7 @@
     "family": "qwen-flash",
     "releaseDate": "2026-02-23",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 0.1,
@@ -3431,6 +3431,11 @@
         "output": 1.2
       },
       {
+        "provider": "google-vertex",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
         "provider": "novita-ai",
         "input": 0.3,
         "output": 1.2
@@ -4004,7 +4009,7 @@
     "family": "gemini",
     "releaseDate": "2026-10-13",
     "knowledgeCutoff": "2026-03",
-    "status": "active",
+    "status": "deprecated",
     "openWeights": false,
     "price": {
       "input": 4,
@@ -5436,6 +5441,37 @@
         "output": 0.6
       }
     ],
+    "aliases": []
+  },
+  {
+    "id": "minimax/MiniMax-M4",
+    "slug": "minimax-m4",
+    "lab": "minimax",
+    "name": "MiniMax-M4",
+    "family": "minimax-m",
+    "releaseDate": "2026-12-03",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 0.8,
+      "output": 3.1,
+      "cacheRead": 0.05
+    },
+    "blended": 1.375,
+    "priceSource": "minimax",
+    "context": 1000000,
+    "maxOutput": 262144,
+    "modalitiesIn": [
+      "text",
+      "image"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": false
+    },
+    "hosts": [],
     "aliases": []
   },
   {
@@ -7484,14 +7520,14 @@
     },
     "hosts": [
       {
-        "provider": "amazon-bedrock",
+        "provider": "azure",
         "input": 4,
         "output": 20
       },
       {
-        "provider": "azure",
-        "input": 4,
-        "output": 20
+        "provider": "amazon-bedrock",
+        "input": 5,
+        "output": 30
       }
     ],
     "aliases": []
@@ -9327,6 +9363,46 @@
         "provider": "azure",
         "input": 0.188,
         "output": 0.625
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "zhipuai/glm-5.3-flashx",
+    "slug": "glm-5.3-flashx",
+    "lab": "zhipuai",
+    "name": "GLM-5.3-FlashX",
+    "family": "glm-flash",
+    "releaseDate": "2026-09-18",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": true,
+    "price": {
+      "input": 0.37,
+      "output": 1.25,
+      "cacheRead": 0.075,
+      "cacheWrite": 0
+    },
+    "blended": 0.59,
+    "priceSource": "zai",
+    "context": 1000000,
+    "maxOutput": 131072,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "novita-ai",
+        "input": 0.37,
+        "output": 1.25
       }
     ],
     "aliases": []
