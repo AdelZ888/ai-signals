@@ -1774,6 +1774,39 @@
     "aliases": []
   },
   {
+    "id": "alibaba/qwen4-35b-a3b",
+    "slug": "qwen4-35b-a3b",
+    "lab": "alibaba",
+    "name": "Qwen4 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-12-04",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": true,
+    "price": {
+      "input": 0.06,
+      "output": 0.36,
+      "cacheRead": 0.003,
+      "cacheWrite": 0.075
+    },
+    "blended": 0.135,
+    "priceSource": "alibaba",
+    "context": 1000000,
+    "maxOutput": 262144,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
+    "aliases": []
+  },
+  {
     "id": "alibaba/qwen4-max",
     "slug": "qwen4-max",
     "lab": "alibaba",
