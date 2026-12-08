@@ -1497,19 +1497,19 @@
     "status": "active",
     "openWeights": false,
     "price": {
-      "input": 0.4,
-      "output": 1.6,
-      "cacheRead": 0.08,
-      "cacheWrite": 0.5,
+      "input": 0.276,
+      "output": 1.101,
+      "cacheRead": 0.056,
+      "cacheWrite": 0.344,
       "tiers": [
         {
           "minContext": 256000,
-          "input": 1.2,
-          "output": 4.8
+          "input": 0.826,
+          "output": 3.301
         }
       ]
     },
-    "blended": 0.7,
+    "blended": 0.4823,
     "priceSource": "alibaba",
     "context": 1000000,
     "maxOutput": 131072,
@@ -1652,12 +1652,12 @@
     "status": "active",
     "openWeights": false,
     "price": {
-      "input": 0.15,
-      "output": 0.47,
-      "cacheRead": 0.016,
-      "cacheWrite": 0.2
+      "input": 0.113,
+      "output": 0.382,
+      "cacheRead": 0.014,
+      "cacheWrite": 0.177
     },
-    "blended": 0.23,
+    "blended": 0.1803,
     "priceSource": "alibaba",
     "context": 1000000,
     "maxOutput": 131072,
