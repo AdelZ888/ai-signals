@@ -3517,14 +3517,14 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 0.075,
+        "output": 0.3
+      },
+      {
         "provider": "deepinfra",
         "input": 0.098,
         "output": 0.294
-      },
-      {
-        "provider": "fireworks-ai",
-        "input": 0.15,
-        "output": 0.6
       },
       {
         "provider": "baseten",
@@ -4907,6 +4907,40 @@
       ]
     },
     "blended": 0.2,
+    "priceSource": "meta",
+    "context": 1048576,
+    "maxOutput": 524288,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
+    "aliases": []
+  },
+  {
+    "id": "meta/muse-ember-1.1",
+    "slug": "muse-ember-1.1",
+    "lab": "meta",
+    "name": "Muse Ember 1.1",
+    "family": "muse-ember",
+    "releaseDate": "2026-12-08",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 0.07,
+      "output": 0.35,
+      "cacheRead": 0.002
+    },
+    "blended": 0.14,
     "priceSource": "meta",
     "context": 1048576,
     "maxOutput": 524288,
@@ -9289,14 +9323,14 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 0.35,
+        "output": 1.1
+      },
+      {
         "provider": "deepinfra",
         "input": 0.5625,
         "output": 2.5
-      },
-      {
-        "provider": "fireworks-ai",
-        "input": 0.7,
-        "output": 2.2
       },
       {
         "provider": "baseten",
