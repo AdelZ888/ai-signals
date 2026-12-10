@@ -1845,6 +1845,11 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 0.75,
+        "output": 2.25
+      },
+      {
         "provider": "deepinfra",
         "input": 1.413,
         "output": 4.24
@@ -1853,11 +1858,6 @@
         "provider": "novita-ai",
         "input": 1.413,
         "output": 4.24
-      },
-      {
-        "provider": "fireworks-ai",
-        "input": 1.5,
-        "output": 4.5
       },
       {
         "provider": "togetherai",
@@ -3409,11 +3409,6 @@
       },
       {
         "provider": "novita-ai",
-        "input": 1.32,
-        "output": 3.96
-      },
-      {
-        "provider": "togetherai",
         "input": 1.32,
         "output": 3.96
       }
@@ -5107,21 +5102,21 @@
     "id": "meta/muse-spark-open",
     "slug": "muse-spark-open",
     "lab": "meta",
-    "name": "Muse Spark Open",
+    "name": "Muse Spark Open Spot",
     "family": "muse-spark",
     "releaseDate": "2026-10-15",
     "knowledgeCutoff": "2026-01-04",
     "status": "active",
     "openWeights": true,
     "price": {
-      "input": 1.25,
-      "output": 4.25,
-      "cacheRead": 0.15
+      "input": 0.625,
+      "output": 2.125,
+      "cacheRead": 0.075
     },
-    "blended": 2,
-    "priceSource": "baseten",
+    "blended": 1,
+    "priceSource": "fireworks-ai",
     "context": 1048576,
-    "maxOutput": 1048576,
+    "maxOutput": 131072,
     "modalitiesIn": [
       "text",
       "image"
@@ -5129,16 +5124,16 @@
     "capabilities": {
       "reasoning": true,
       "toolCall": true,
-      "structuredOutput": false
+      "structuredOutput": true
     },
     "hosts": [
       {
-        "provider": "baseten",
-        "input": 1.25,
-        "output": 4.25
+        "provider": "fireworks-ai",
+        "input": 0.625,
+        "output": 2.125
       },
       {
-        "provider": "fireworks-ai",
+        "provider": "baseten",
         "input": 1.25,
         "output": 4.25
       },
@@ -6579,8 +6574,8 @@
     "hosts": [
       {
         "provider": "fireworks-ai",
-        "input": 2.1,
-        "output": 10.5
+        "input": 1.5,
+        "output": 7.5
       },
       {
         "provider": "deepinfra",
@@ -6652,17 +6647,17 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 1,
+        "output": 5
+      },
+      {
         "provider": "deepinfra",
         "input": 1.9,
         "output": 9.5
       },
       {
         "provider": "baseten",
-        "input": 2,
-        "output": 10
-      },
-      {
-        "provider": "fireworks-ai",
         "input": 2,
         "output": 10
       },
@@ -8250,11 +8245,6 @@
         "output": 0.6
       },
       {
-        "provider": "togetherai",
-        "input": 0.15,
-        "output": 0.6
-      },
-      {
         "provider": "scaleway",
         "input": 0.168225,
         "output": 0.6729
@@ -9164,7 +9154,7 @@
     "lab": "zhipuai",
     "name": "GLM-5-Turbo",
     "family": "glm-turbo",
-    "releaseDate": "2026-03-16",
+    "releaseDate": "2026-03-15",
     "knowledgeCutoff": null,
     "status": "active",
     "openWeights": false,
@@ -9232,7 +9222,7 @@
     "lab": "zhipuai",
     "name": "GLM-5.2",
     "family": "glm",
-    "releaseDate": "2026-06-13",
+    "releaseDate": "2026-06-16",
     "knowledgeCutoff": null,
     "status": "active",
     "openWeights": true,
@@ -9333,6 +9323,11 @@
         "output": 2.5
       },
       {
+        "provider": "togetherai",
+        "input": 1.26,
+        "output": 3.96
+      },
+      {
         "provider": "baseten",
         "input": 1.4,
         "output": 4.4
@@ -9349,11 +9344,6 @@
       },
       {
         "provider": "novita-ai",
-        "input": 1.4,
-        "output": 4.4
-      },
-      {
-        "provider": "togetherai",
         "input": 1.4,
         "output": 4.4
       },
@@ -9409,8 +9399,8 @@
     "hosts": [
       {
         "provider": "fireworks-ai",
-        "input": 0.075,
-        "output": 0.25
+        "input": 0.0375,
+        "output": 0.125
       },
       {
         "provider": "baseten",
@@ -9575,7 +9565,7 @@
     "lab": "zhipuai",
     "name": "GLM-5V-Turbo",
     "family": "glmv-turbo",
-    "releaseDate": "2026-04-01",
+    "releaseDate": "2026-04-02",
     "knowledgeCutoff": null,
     "status": "active",
     "openWeights": false,
