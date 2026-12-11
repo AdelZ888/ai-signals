@@ -1808,6 +1808,11 @@
         "provider": "novita-ai",
         "input": 0.057,
         "output": 0.339
+      },
+      {
+        "provider": "deepinfra",
+        "input": 0.06,
+        "output": 0.36
       }
     ],
     "aliases": []
@@ -3522,6 +3527,11 @@
         "output": 0.294
       },
       {
+        "provider": "togetherai",
+        "input": 0.2,
+        "output": 0.8
+      },
+      {
         "provider": "baseten",
         "input": 0.3,
         "output": 1.2
@@ -3543,11 +3553,6 @@
       },
       {
         "provider": "novita-ai",
-        "input": 0.3,
-        "output": 1.2
-      },
-      {
-        "provider": "togetherai",
         "input": 0.3,
         "output": 1.2
       },
@@ -8177,6 +8182,47 @@
       "text",
       "image",
       "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
+    "aliases": []
+  },
+  {
+    "id": "openai/gpt-6.3-astra",
+    "slug": "gpt-6.3-astra",
+    "lab": "openai",
+    "name": "GPT-6.3 Astra",
+    "family": "gpt-astra",
+    "releaseDate": "2026-12-11",
+    "knowledgeCutoff": "2026-05-18",
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "tiers": [
+        {
+          "minContext": 272000,
+          "input": 16,
+          "output": 60
+        }
+      ]
+    },
+    "blended": 16,
+    "priceSource": "openai",
+    "context": 1050000,
+    "maxOutput": 128000,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "pdf",
+      "audio"
     ],
     "capabilities": {
       "reasoning": true,
