@@ -3577,14 +3577,19 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 0.075,
+        "output": 0.3
+      },
+      {
         "provider": "deepinfra",
         "input": 0.098,
         "output": 0.294
       },
       {
-        "provider": "fireworks-ai",
-        "input": 0.15,
-        "output": 0.6
+        "provider": "togetherai",
+        "input": 0.24,
+        "output": 0.96
       },
       {
         "provider": "baseten",
@@ -9692,6 +9697,11 @@
       },
       {
         "provider": "nebius",
+        "input": 1.4,
+        "output": 4.4
+      },
+      {
+        "provider": "novita-ai",
         "input": 1.4,
         "output": 4.4
       }
