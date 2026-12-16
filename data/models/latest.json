@@ -1385,13 +1385,7 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [
-      {
-        "provider": "togetherai",
-        "input": 0.5,
-        "output": 3
-      }
-    ],
+    "hosts": [],
     "aliases": []
   },
   {
@@ -1477,11 +1471,6 @@
         "provider": "deepinfra",
         "input": 2.5,
         "output": 7.5
-      },
-      {
-        "provider": "togetherai",
-        "input": 2.5,
-        "output": 7.5
       }
     ],
     "aliases": []
@@ -1523,13 +1512,7 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [
-      {
-        "provider": "togetherai",
-        "input": 0.32,
-        "output": 1.28
-      }
-    ],
+    "hosts": [],
     "aliases": []
   },
   {
@@ -1679,11 +1662,6 @@
       },
       {
         "provider": "novita-ai",
-        "input": 0.15,
-        "output": 0.47
-      },
-      {
-        "provider": "togetherai",
         "input": 0.15,
         "output": 0.47
       }
@@ -1863,11 +1841,6 @@
         "provider": "novita-ai",
         "input": 1.413,
         "output": 4.24
-      },
-      {
-        "provider": "togetherai",
-        "input": 1.5,
-        "output": 4.5
       }
     ],
     "aliases": []
@@ -3279,6 +3252,11 @@
         "output": 0.936
       },
       {
+        "provider": "azure",
+        "input": 0.44,
+        "output": 1.32
+      },
+      {
         "provider": "novita-ai",
         "input": 0.44,
         "output": 1.32
@@ -3532,6 +3510,11 @@
         "output": 0.8
       },
       {
+        "provider": "azure",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
         "provider": "baseten",
         "input": 0.3,
         "output": 1.2
@@ -3592,7 +3575,33 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "deepinfra",
+        "input": 0.098,
+        "output": 0.294
+      },
+      {
+        "provider": "fireworks-ai",
+        "input": 0.15,
+        "output": 0.6
+      },
+      {
+        "provider": "baseten",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
+        "provider": "cloudflare-workers-ai",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
+        "provider": "novita-ai",
+        "input": 0.3,
+        "output": 1.2
+      }
+    ],
     "aliases": []
   },
   {
@@ -3705,7 +3714,7 @@
     "family": "gemini-flash",
     "releaseDate": "2025-12-17",
     "knowledgeCutoff": "2025-01",
-    "status": "active",
+    "status": "beta",
     "openWeights": false,
     "price": {
       "input": 0.5,
@@ -3785,7 +3794,7 @@
     "family": "gemini-pro",
     "releaseDate": "2026-02-19",
     "knowledgeCutoff": "2025-01",
-    "status": "active",
+    "status": "beta",
     "openWeights": false,
     "price": {
       "input": 2,
@@ -3832,7 +3841,7 @@
     "family": "gemini-pro",
     "releaseDate": "2026-02-19",
     "knowledgeCutoff": "2025-01",
-    "status": "active",
+    "status": "beta",
     "openWeights": false,
     "price": {
       "input": 2,
@@ -5872,6 +5881,11 @@
         "provider": "amazon-bedrock",
         "input": 0.5,
         "output": 1.5
+      },
+      {
+        "provider": "azure",
+        "input": 0.5,
+        "output": 1.5
       }
     ],
     "aliases": []
@@ -5978,6 +5992,42 @@
         "provider": "scaleway",
         "input": 1.68225,
         "output": 8.41125
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "mistral/mistral-medium-3-5",
+    "slug": "mistral-medium-3-5",
+    "lab": "mistral",
+    "name": "Mistral Medium 3.5 (3-5)",
+    "family": "mistral-medium",
+    "releaseDate": "2026-04-28",
+    "knowledgeCutoff": null,
+    "status": "beta",
+    "openWeights": true,
+    "price": {
+      "input": 1.5,
+      "output": 7.5
+    },
+    "blended": 3,
+    "priceSource": "azure",
+    "context": 128000,
+    "maxOutput": 4096,
+    "modalitiesIn": [
+      "text",
+      "image"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": false,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "azure",
+        "input": 1.5,
+        "output": 7.5
       }
     ],
     "aliases": []
@@ -6317,7 +6367,8 @@
     "openWeights": true,
     "price": {
       "input": 0.1,
-      "output": 0.3
+      "output": 0.3,
+      "cacheRead": 0.01
     },
     "blended": 0.15,
     "priceSource": "mistral",
@@ -8706,6 +8757,11 @@
     "hosts": [
       {
         "provider": "amazon-bedrock",
+        "input": 1.25,
+        "output": 2.5
+      },
+      {
+        "provider": "azure",
         "input": 1.25,
         "output": 2.5
       },
