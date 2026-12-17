@@ -3593,8 +3593,8 @@
       },
       {
         "provider": "baseten",
-        "input": 0.3,
-        "output": 1.2
+        "input": 0.25,
+        "output": 1
       },
       {
         "provider": "cloudflare-workers-ai",
@@ -5595,7 +5595,13 @@
       "toolCall": true,
       "structuredOutput": false
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "fireworks-ai",
+        "input": 0.8,
+        "output": 3.1
+      }
+    ],
     "aliases": []
   },
   {
@@ -8340,6 +8346,11 @@
     "hosts": [
       {
         "provider": "amazon-bedrock",
+        "input": 8,
+        "output": 40
+      },
+      {
+        "provider": "azure",
         "input": 8,
         "output": 40
       }
