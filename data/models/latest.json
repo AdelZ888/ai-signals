@@ -3578,18 +3578,18 @@
     "hosts": [
       {
         "provider": "fireworks-ai",
-        "input": 0.075,
+        "input": 0.0375,
         "output": 0.3
+      },
+      {
+        "provider": "togetherai",
+        "input": 0.06,
+        "output": 0.24
       },
       {
         "provider": "deepinfra",
         "input": 0.098,
         "output": 0.294
-      },
-      {
-        "provider": "togetherai",
-        "input": 0.24,
-        "output": 0.96
       },
       {
         "provider": "baseten",
@@ -5856,6 +5856,70 @@
         "output": 0.15
       }
     ],
+    "aliases": []
+  },
+  {
+    "id": "mistral/mistral-5-flash",
+    "slug": "mistral-5-flash",
+    "lab": "mistral",
+    "name": "Mistral 5 Flash",
+    "family": "mistral-flash",
+    "releaseDate": "2026-12-17",
+    "knowledgeCutoff": null,
+    "status": "beta",
+    "openWeights": true,
+    "price": {
+      "input": 0.21,
+      "output": 0.6,
+      "cacheRead": 0.025
+    },
+    "blended": 0.3075,
+    "priceSource": "mistral",
+    "context": 1048576,
+    "maxOutput": 262144,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
+    "aliases": []
+  },
+  {
+    "id": "mistral/mistral-5-nano",
+    "slug": "mistral-5-nano",
+    "lab": "mistral",
+    "name": "Mistral 5 Nano",
+    "family": "mistral-nano",
+    "releaseDate": "2026-12-17",
+    "knowledgeCutoff": null,
+    "status": "beta",
+    "openWeights": true,
+    "price": {
+      "input": 0.105,
+      "output": 0.3,
+      "cacheRead": 0.0125
+    },
+    "blended": 0.1538,
+    "priceSource": "mistral",
+    "context": 1048576,
+    "maxOutput": 262144,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
     "aliases": []
   },
   {
