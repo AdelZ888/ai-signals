@@ -2123,50 +2123,6 @@
         "provider": "amazon-bedrock",
         "input": 15,
         "output": 75
-      },
-      {
-        "provider": "google-vertex",
-        "input": 15,
-        "output": 75
-      }
-    ],
-    "aliases": []
-  },
-  {
-    "id": "anthropic/claude-opus-4-20250514",
-    "slug": "claude-opus-4-20250514",
-    "lab": "anthropic",
-    "name": "Claude Opus 4",
-    "family": "claude-opus",
-    "releaseDate": "2025-05-22",
-    "knowledgeCutoff": "2025-03-31",
-    "status": "deprecated",
-    "openWeights": false,
-    "price": {
-      "input": 15,
-      "output": 75,
-      "cacheRead": 1.5,
-      "cacheWrite": 18.75
-    },
-    "blended": 30,
-    "priceSource": "google-vertex",
-    "context": 200000,
-    "maxOutput": 32000,
-    "modalitiesIn": [
-      "text",
-      "image",
-      "pdf"
-    ],
-    "capabilities": {
-      "reasoning": true,
-      "toolCall": true,
-      "structuredOutput": false
-    },
-    "hosts": [
-      {
-        "provider": "google-vertex",
-        "input": 15,
-        "output": 75
       }
     ],
     "aliases": []
@@ -2442,45 +2398,6 @@
         "provider": "google-vertex",
         "input": 4,
         "output": 20
-      }
-    ],
-    "aliases": []
-  },
-  {
-    "id": "anthropic/claude-sonnet-4-20250514",
-    "slug": "claude-sonnet-4-20250514",
-    "lab": "anthropic",
-    "name": "Claude Sonnet 4",
-    "family": "claude-sonnet",
-    "releaseDate": "2025-05-22",
-    "knowledgeCutoff": "2025-03-31",
-    "status": "deprecated",
-    "openWeights": false,
-    "price": {
-      "input": 3,
-      "output": 15,
-      "cacheRead": 0.3,
-      "cacheWrite": 3.75
-    },
-    "blended": 6,
-    "priceSource": "google-vertex",
-    "context": 200000,
-    "maxOutput": 64000,
-    "modalitiesIn": [
-      "text",
-      "image",
-      "pdf"
-    ],
-    "capabilities": {
-      "reasoning": true,
-      "toolCall": true,
-      "structuredOutput": false
-    },
-    "hosts": [
-      {
-        "provider": "google-vertex",
-        "input": 3,
-        "output": 15
       }
     ],
     "aliases": []
@@ -3759,7 +3676,7 @@
     "family": "gemini-flash-lite",
     "releaseDate": "2026-05-07",
     "knowledgeCutoff": "2025-01",
-    "status": "deprecated",
+    "status": "active",
     "openWeights": false,
     "price": {
       "input": 0.25,
@@ -4243,6 +4160,40 @@
         "output": 15
       }
     ],
+    "aliases": []
+  },
+  {
+    "id": "google/gemini-helium",
+    "slug": "gemini-helium",
+    "lab": "google",
+    "name": "Gemini Helium",
+    "family": "gemini",
+    "releaseDate": "2026-12-18",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.075
+    },
+    "blended": 3,
+    "priceSource": "google",
+    "context": 1048576,
+    "maxOutput": 65536,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
     "aliases": []
   },
   {
@@ -5545,8 +5496,8 @@
     "hosts": [
       {
         "provider": "fireworks-ai",
-        "input": 0.15,
-        "output": 0.6
+        "input": 0.075,
+        "output": 0.3
       },
       {
         "provider": "nebius",
@@ -5876,7 +5827,7 @@
     "blended": 0.3075,
     "priceSource": "mistral",
     "context": 1048576,
-    "maxOutput": 262144,
+    "maxOutput": 256000,
     "modalitiesIn": [
       "text",
       "image",
@@ -5908,7 +5859,7 @@
     "blended": 0.1538,
     "priceSource": "mistral",
     "context": 1048576,
-    "maxOutput": 262144,
+    "maxOutput": 256000,
     "modalitiesIn": [
       "text",
       "image",
@@ -8767,7 +8718,7 @@
     "family": "grok",
     "releaseDate": "2026-03-09",
     "knowledgeCutoff": null,
-    "status": "active",
+    "status": "beta",
     "openWeights": false,
     "price": {
       "input": 1.25,
