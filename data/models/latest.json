@@ -3605,11 +3605,11 @@
     "status": "deprecated",
     "openWeights": false,
     "price": {
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15
     },
-    "blended": 1.5,
+    "blended": 3,
     "priceSource": "google",
     "context": 1048576,
     "maxOutput": 65536,
@@ -3893,11 +3893,11 @@
     "status": "active",
     "openWeights": false,
     "price": {
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15
     },
-    "blended": 1.5,
+    "blended": 3,
     "priceSource": "google",
     "context": 1048576,
     "maxOutput": 65536,
@@ -3916,8 +3916,8 @@
     "hosts": [
       {
         "provider": "google-vertex",
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       }
     ],
     "aliases": []
@@ -3933,11 +3933,11 @@
     "status": "deprecated",
     "openWeights": false,
     "price": {
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15
     },
-    "blended": 1.5,
+    "blended": 3,
     "priceSource": "google",
     "context": 1048576,
     "maxOutput": 65536,
@@ -3956,8 +3956,8 @@
     "hosts": [
       {
         "provider": "google-vertex",
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       }
     ],
     "aliases": []
@@ -3973,11 +3973,11 @@
     "status": "active",
     "openWeights": false,
     "price": {
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15
     },
-    "blended": 1.5,
+    "blended": 3,
     "priceSource": "google",
     "context": 1048576,
     "maxOutput": 65536,
@@ -3996,8 +3996,8 @@
     "hosts": [
       {
         "provider": "google-vertex",
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       }
     ],
     "aliases": []
@@ -4539,11 +4539,6 @@
         "output": 0.05
       },
       {
-        "provider": "groq",
-        "input": 0.05,
-        "output": 0.08
-      },
-      {
         "provider": "amazon-bedrock",
         "input": 0.22,
         "output": 0.22
@@ -4618,11 +4613,6 @@
         "provider": "deepinfra",
         "input": 0.1,
         "output": 0.32
-      },
-      {
-        "provider": "groq",
-        "input": 0.59,
-        "output": 0.79
       },
       {
         "provider": "amazon-bedrock",
@@ -4952,7 +4942,51 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "azure",
+        "input": 0.07,
+        "output": 0.35
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "meta/muse-glimmer-1.5",
+    "slug": "muse-glimmer-1.5",
+    "lab": "meta",
+    "name": "Muse Glimmer 1.5",
+    "family": "muse-glimmer",
+    "releaseDate": "2026-12-18",
+    "knowledgeCutoff": "2026-02-28",
+    "status": "active",
+    "openWeights": true,
+    "price": {
+      "input": 0.3,
+      "output": 1.2,
+      "cacheRead": 0.04
+    },
+    "blended": 0.525,
+    "priceSource": "deepinfra",
+    "context": 1048576,
+    "maxOutput": 1048576,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "deepinfra",
+        "input": 0.3,
+        "output": 1.2
+      }
+    ],
     "aliases": []
   },
   {
@@ -5096,7 +5130,13 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "azure",
+        "input": 1.25,
+        "output": 4.25
+      }
+    ],
     "aliases": []
   },
   {
@@ -5182,7 +5222,13 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "azure",
+        "input": 4,
+        "output": 20
+      }
+    ],
     "aliases": []
   },
   {
