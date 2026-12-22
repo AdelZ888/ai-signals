@@ -2403,6 +2403,50 @@
     "aliases": []
   },
   {
+    "id": "anthropic/claude-opus-5-6",
+    "slug": "claude-opus-5-6",
+    "lab": "anthropic",
+    "name": "Claude Opus 5.6",
+    "family": "claude-opus",
+    "releaseDate": "2026-12-21",
+    "knowledgeCutoff": "2026-10",
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2,
+      "cacheWrite": 5
+    },
+    "blended": 8,
+    "priceSource": "anthropic",
+    "context": 1000000,
+    "maxOutput": 128000,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
+      {
+        "provider": "azure",
+        "input": 4,
+        "output": 20
+      },
+      {
+        "provider": "google-vertex",
+        "input": 4,
+        "output": 20
+      }
+    ],
+    "aliases": []
+  },
+  {
     "id": "anthropic/claude-sonnet-4-5-20250929",
     "slug": "claude-sonnet-4-5-20250929",
     "lab": "anthropic",
@@ -2575,6 +2619,50 @@
         "input": 2,
         "output": 10
       },
+      {
+        "provider": "azure",
+        "input": 2,
+        "output": 10
+      },
+      {
+        "provider": "google-vertex",
+        "input": 2,
+        "output": 10
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "anthropic/claude-sonnet-5-6",
+    "slug": "claude-sonnet-5-6",
+    "lab": "anthropic",
+    "name": "Claude Sonnet 5.6",
+    "family": "claude-sonnet",
+    "releaseDate": "2026-12-21",
+    "knowledgeCutoff": "2026-10",
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5
+    },
+    "blended": 4,
+    "priceSource": "anthropic",
+    "context": 1000000,
+    "maxOutput": 128000,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [
       {
         "provider": "azure",
         "input": 2,
@@ -4336,7 +4424,7 @@
     "name": "Gemma 4 26B A4B IT",
     "family": "gemma",
     "releaseDate": "2026-04-02",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2025-01",
     "status": "active",
     "openWeights": true,
     "price": {
@@ -4435,7 +4523,7 @@
     "name": "Gemma 4 E2B IT",
     "family": "gemma",
     "releaseDate": "2026-04-02",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2025-01",
     "status": "active",
     "openWeights": true,
     "price": {
@@ -8857,7 +8945,7 @@
     "name": "Grok 4.5",
     "family": "grok",
     "releaseDate": "2026-07-08",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2026-01",
     "status": "active",
     "openWeights": false,
     "price": {
@@ -9114,7 +9202,7 @@
     },
     "blended": 0.9,
     "priceSource": "zai",
-    "context": 64000,
+    "context": 65536,
     "maxOutput": 16384,
     "modalitiesIn": [
       "text",
