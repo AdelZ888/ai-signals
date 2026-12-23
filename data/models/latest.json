@@ -2434,6 +2434,11 @@
     },
     "hosts": [
       {
+        "provider": "amazon-bedrock",
+        "input": 4,
+        "output": 20
+      },
+      {
         "provider": "azure",
         "input": 4,
         "output": 20
@@ -2663,6 +2668,11 @@
       "structuredOutput": true
     },
     "hosts": [
+      {
+        "provider": "amazon-bedrock",
+        "input": 2,
+        "output": 10
+      },
       {
         "provider": "azure",
         "input": 2,
@@ -3902,10 +3912,10 @@
     "openWeights": false,
     "price": {
       "input": 1.5,
-      "output": 9,
+      "output": 7.5,
       "cacheRead": 0.15
     },
-    "blended": 3.375,
+    "blended": 3,
     "priceSource": "google",
     "context": 1048576,
     "maxOutput": 65536,
