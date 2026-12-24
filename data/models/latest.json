@@ -4067,7 +4067,7 @@
     "name": "Gemini 3.8 Flash",
     "family": "gemini-flash",
     "releaseDate": "2026-09-02",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2026-03",
     "status": "active",
     "openWeights": false,
     "price": {
@@ -4267,7 +4267,7 @@
     "name": "Gemini Helium",
     "family": "gemini",
     "releaseDate": "2026-12-18",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2026-03",
     "status": "active",
     "openWeights": false,
     "price": {
@@ -9832,7 +9832,7 @@
     "releaseDate": "2026-11-23",
     "knowledgeCutoff": null,
     "status": "active",
-    "openWeights": false,
+    "openWeights": true,
     "price": {
       "input": 1.4,
       "output": 4.4,
