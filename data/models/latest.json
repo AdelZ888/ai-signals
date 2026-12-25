@@ -3553,11 +3553,6 @@
         "provider": "novita-ai",
         "input": 0.3,
         "output": 1.2
-      },
-      {
-        "provider": "scaleway",
-        "input": 0.672,
-        "output": 2.016
       }
     ],
     "aliases": []
@@ -3620,6 +3615,11 @@
         "provider": "novita-ai",
         "input": 0.3,
         "output": 1.2
+      },
+      {
+        "provider": "scaleway",
+        "input": 0.64242,
+        "output": 1.92726
       }
     ],
     "aliases": []
@@ -4158,7 +4158,7 @@
     "blended": 8,
     "priceSource": "google",
     "context": 1048576,
-    "maxOutput": 32768,
+    "maxOutput": 65536,
     "modalitiesIn": [
       "text",
       "image",
@@ -9856,12 +9856,22 @@
     },
     "hosts": [
       {
+        "provider": "deepinfra",
+        "input": 1.19,
+        "output": 3.74
+      },
+      {
         "provider": "amazon-bedrock",
         "input": 1.4,
         "output": 4.4
       },
       {
         "provider": "baseten",
+        "input": 1.4,
+        "output": 4.4
+      },
+      {
+        "provider": "fireworks-ai",
         "input": 1.4,
         "output": 4.4
       },
