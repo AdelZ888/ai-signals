@@ -3593,8 +3593,8 @@
       },
       {
         "provider": "togetherai",
-        "input": 0.06,
-        "output": 0.24
+        "input": 0.075,
+        "output": 0.3
       },
       {
         "provider": "deepinfra",
@@ -7019,6 +7019,39 @@
     "aliases": []
   },
   {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "slug": "kimi-k3.2-flash",
+    "lab": "moonshotai",
+    "name": "Kimi K3.2 Flash",
+    "family": "kimi-flash",
+    "releaseDate": "2026-12-22",
+    "knowledgeCutoff": null,
+    "status": "active",
+    "openWeights": false,
+    "price": {
+      "input": 0.3,
+      "output": 1.2,
+      "cacheRead": 0.006,
+      "cacheWrite": 0.3
+    },
+    "blended": 0.525,
+    "priceSource": "moonshotai",
+    "context": 1048576,
+    "maxOutput": 1048576,
+    "modalitiesIn": [
+      "text",
+      "image",
+      "video"
+    ],
+    "capabilities": {
+      "reasoning": true,
+      "toolCall": true,
+      "structuredOutput": true
+    },
+    "hosts": [],
+    "aliases": []
+  },
+  {
     "id": "openai/gpt-4-turbo",
     "slug": "gpt-4-turbo",
     "lab": "openai",
@@ -9856,6 +9889,11 @@
     },
     "hosts": [
       {
+        "provider": "fireworks-ai",
+        "input": 0.7,
+        "output": 2.2
+      },
+      {
         "provider": "deepinfra",
         "input": 1.19,
         "output": 3.74
@@ -9867,11 +9905,6 @@
       },
       {
         "provider": "baseten",
-        "input": 1.4,
-        "output": 4.4
-      },
-      {
-        "provider": "fireworks-ai",
         "input": 1.4,
         "output": 4.4
       },
