@@ -4291,7 +4291,13 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "google-vertex",
+        "input": 1.5,
+        "output": 7.5
+      }
+    ],
     "aliases": []
   },
   {
@@ -6433,8 +6439,8 @@
     },
     "blended": 3,
     "priceSource": "amazon-bedrock",
-    "context": 128000,
-    "maxOutput": 8192,
+    "context": 131072,
+    "maxOutput": 131072,
     "modalitiesIn": [
       "text",
       "image"
