@@ -1783,14 +1783,14 @@
     },
     "hosts": [
       {
+        "provider": "deepinfra",
+        "input": 0.048,
+        "output": 0.288
+      },
+      {
         "provider": "novita-ai",
         "input": 0.057,
         "output": 0.339
-      },
-      {
-        "provider": "deepinfra",
-        "input": 0.06,
-        "output": 0.36
       }
     ],
     "aliases": []
@@ -3608,6 +3608,11 @@
       },
       {
         "provider": "cloudflare-workers-ai",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
+        "provider": "nebius",
         "input": 0.3,
         "output": 1.2
       },
