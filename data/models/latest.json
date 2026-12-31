@@ -7059,7 +7059,13 @@
       "toolCall": true,
       "structuredOutput": true
     },
-    "hosts": [],
+    "hosts": [
+      {
+        "provider": "fireworks-ai",
+        "input": 0.3,
+        "output": 1.2
+      }
+    ],
     "aliases": []
   },
   {
