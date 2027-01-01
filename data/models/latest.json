@@ -3592,14 +3592,14 @@
         "output": 0.3
       },
       {
-        "provider": "togetherai",
-        "input": 0.075,
-        "output": 0.3
-      },
-      {
         "provider": "deepinfra",
         "input": 0.098,
         "output": 0.294
+      },
+      {
+        "provider": "togetherai",
+        "input": 0.09,
+        "output": 0.36
       },
       {
         "provider": "baseten",
@@ -6727,17 +6727,17 @@
     "family": "kimi",
     "releaseDate": "2026-04-20",
     "knowledgeCutoff": "2025-01",
-    "status": "deprecated",
+    "status": "active",
     "openWeights": true,
     "price": {
-      "input": 0.95,
-      "output": 4,
-      "cacheRead": 0.16
+      "input": 0.75,
+      "output": 3.5,
+      "cacheRead": 0.15
     },
-    "blended": 1.7125,
-    "priceSource": "moonshotai",
+    "blended": 1.4375,
+    "priceSource": "deepinfra",
     "context": 262144,
-    "maxOutput": 262144,
+    "maxOutput": 16384,
     "modalitiesIn": [
       "text",
       "image",
@@ -6775,7 +6775,7 @@
     "family": "kimi-code",
     "releaseDate": "2026-06-12",
     "knowledgeCutoff": "2025-01",
-    "status": "deprecated",
+    "status": "beta",
     "openWeights": true,
     "price": {
       "input": 0.95,
@@ -6783,13 +6783,12 @@
       "cacheRead": 0.19
     },
     "blended": 1.7125,
-    "priceSource": "moonshotai",
+    "priceSource": "azure",
     "context": 262144,
     "maxOutput": 262144,
     "modalitiesIn": [
       "text",
-      "image",
-      "video"
+      "image"
     ],
     "capabilities": {
       "reasoning": true,
@@ -6808,38 +6807,6 @@
         "output": 4
       }
     ],
-    "aliases": []
-  },
-  {
-    "id": "moonshotai/kimi-k2.7-code-highspeed",
-    "slug": "kimi-k2.7-code-highspeed",
-    "lab": "moonshotai",
-    "name": "Kimi K2.7 Code HighSpeed",
-    "family": "kimi-code",
-    "releaseDate": "2026-06-12",
-    "knowledgeCutoff": "2025-01",
-    "status": "deprecated",
-    "openWeights": true,
-    "price": {
-      "input": 1.9,
-      "output": 8,
-      "cacheRead": 0.38
-    },
-    "blended": 3.425,
-    "priceSource": "moonshotai",
-    "context": 262144,
-    "maxOutput": 262144,
-    "modalitiesIn": [
-      "text",
-      "image",
-      "video"
-    ],
-    "capabilities": {
-      "reasoning": true,
-      "toolCall": true,
-      "structuredOutput": true
-    },
-    "hosts": [],
     "aliases": []
   },
   {
@@ -7062,8 +7029,18 @@
     "hosts": [
       {
         "provider": "fireworks-ai",
+        "input": 0.15,
+        "output": 0.6
+      },
+      {
+        "provider": "nebius",
         "input": 0.3,
         "output": 1.2
+      },
+      {
+        "provider": "amazon-bedrock",
+        "input": 0.36,
+        "output": 1.44
       }
     ],
     "aliases": []
