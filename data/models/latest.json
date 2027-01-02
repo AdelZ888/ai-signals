@@ -7818,12 +7818,12 @@
     },
     "hosts": [
       {
-        "provider": "azure",
-        "input": 4,
-        "output": 20
+        "provider": "amazon-bedrock",
+        "input": 5,
+        "output": 30
       },
       {
-        "provider": "amazon-bedrock",
+        "provider": "azure",
         "input": 5,
         "output": 30
       }
